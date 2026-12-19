@@ -1,0 +1,8 @@
+{
+  "description": "AIエージェントチーム（本家MUSEと一号〜六号）のコマンドセンターHUD。稼働状態、担当業務、トークン使用量、承認待ち案件を一覧表示し、承認操作が実際に記録されるダッシュボード。",
+  "entry": "client/dist/index.html",
+  "name": "バーチャルオフィス HUD",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "batiyaruohuisu-hud-2"
+}
