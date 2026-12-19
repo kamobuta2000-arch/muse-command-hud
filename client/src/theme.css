@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=M+PLUS+1+Code:wght@400;500;700&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #050b18;
+  --surface: #0a1628;
+  --surface-2: #0e1e38;
+  --text: #e2e8f0;
+  --dim: #94a3b8;
+  --border: #1e3a5f;
+  --accent: #22d3ee;
+  --on-accent: #04202b;
+  --magenta: #e879f9;
+  --amber: #fbbf24;
+  --radius: 10px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 50% -10%, rgba(34, 211, 238, 0.08), transparent 60%),
+    var(--bg);
+}
+
+.font-hud {
+  font-family: "M PLUS 1 Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Hologram core pulse */
+@keyframes corePulse {
+  0%, 100% { opacity: 0.55; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.12); }
+}
+.core-pulse {
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: corePulse 2.6s ease-in-out infinite;
+}
+
+@keyframes ringSpin {
+  from { stroke-dashoffset: 0; }
+  to { stroke-dashoffset: -240; }
+}
+.ring-spin {
+  animation: ringSpin 14s linear infinite;
+}
+
+@keyframes particleDrift {
+  0% { transform: translate(0, 0); opacity: 0; }
+  12% { opacity: 0.9; }
+  88% { opacity: 0.9; }
+  100% { transform: translate(var(--dx), var(--dy)); opacity: 0; }
+}
+.particle {
+  animation: particleDrift var(--dur, 7s) linear infinite;
+}
+
+@keyframes alertBlink {
+  0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(232, 121, 249, 0.55); }
+  50% { opacity: 0.72; box-shadow: 0 0 0 7px rgba(232, 121, 249, 0); }
+}
+.alert-blink {
+  animation: alertBlink 1.15s ease-in-out infinite;
+}
+
+@keyframes deskBlink {
+  0%, 100% { opacity: 0.95; }
+  50% { opacity: 0.25; }
+}
+.desk-blink {
+  animation: deskBlink 1.15s ease-in-out infinite;
+}
+
+@keyframes fxDash {
+  to { stroke-dashoffset: -42; }
+}
+.fx-beam {
+  animation: fxDash 0.45s linear infinite;
+}
+
+@keyframes fxRingPulse {
+  0%, 100% { opacity: 0.95; }
+  50% { opacity: 0.3; }
+}
+.fx-ring {
+  animation: fxRingPulse 0.55s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .core-pulse, .ring-spin, .particle, .alert-blink, .desk-blink, .fx-beam, .fx-ring {
+    animation: none;
+  }
+}
+
+/* Phone tap targets: at least 32px tall. */
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2rem;
+  }
+}
