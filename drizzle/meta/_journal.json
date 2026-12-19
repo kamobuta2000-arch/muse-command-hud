@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797617184591,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797617184591,
+      "tag": "0002_approvals_table_replace_entries",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1797618264561,
+      "tag": "0003_approval_summary_agent_tasks_avatars_gemini_usage",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1797618879095,
+      "tag": "0004_add_owner_tasks_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1797619084172,
+      "tag": "0005_drop_owner_tasks_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1797619624160,
+      "tag": "0006_add_meeting_reports_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1797656572253,
+      "tag": "0007_add_tiktok_stats_table",
+      "breakpoints": true
+    }
+  ]
+}
